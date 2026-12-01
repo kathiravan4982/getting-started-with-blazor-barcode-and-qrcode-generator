@@ -1,4 +1,4 @@
-﻿@page "/"
+@page "/"
 @using Syncfusion.Blazor.Buttons;
 
 <SfButton OnClick="OnExport">Export</SfButton>
@@ -12,7 +12,7 @@
 </SfBarcodeGenerator>
 
 @code {
-    SfBarcodeGenerator BarcodeInst;
+    SfBarcodeGenerator BarcodeInst = default!;
 
     private void OnExport()
     {

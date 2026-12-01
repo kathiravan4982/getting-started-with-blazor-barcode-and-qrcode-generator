@@ -13,16 +13,15 @@ A quick-start project that shows how to add the Syncfusion Barcode and QR Code G
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 8.0 SDK or later
+* Visual Studio 2022 (or Visual Studio Code with the C# Dev Kit)
+* .NET 10 SDK
 * Syncfusion Blazor NuGet packages
 
 ## How to run the project
 
 * Checkout this repository in your local disk.
-* Open the solution file using the Visual Studio 2022.
-* Restore the NuGet packages by rebuilding the solution.
-* Run the project.
+* Run `dotnet restore` to restore the NuGet packages.
+* Run `dotnet run` (or press F5 in Visual Studio) to run the project.
 
 ## Configuration
 
